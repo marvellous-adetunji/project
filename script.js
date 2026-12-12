@@ -1,4 +1,5 @@
 
+
 // Welcome message
 console.log("Welcome to Marvellous' Portfolio!");
 
@@ -11,8 +12,5 @@ if (projectButton) {
     });
 }
 
-
- 
-}
 
 }

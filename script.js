@@ -11,15 +11,8 @@ if (projectButton) {
     });
 }
 
-// Contact form interaction
-const contactForm = document.querySelector("#contact-form");
 
-if (contactForm) {
-    contactForm.addEventListener("submit", function(event) {
-        event.preventDefault();
+ 
+}
 
-        alert("Thank you for your message! This form is currently a demo.");
-
-        contactForm.reset();
-    });
 }

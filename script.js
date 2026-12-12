@@ -1,17 +1,25 @@
+
 // Welcome message
 console.log("Welcome to Marvellous' Portfolio!");
 
-// Button interaction
+// Project button interaction
 const projectButton = document.querySelector("#home a");
 
-projectButton.addEventListener("click", function() {
-    alert("Thanks for checking out my projects!");
-});const contactForm = document.querySelector("#contact-form");
+if (projectButton) {
+    projectButton.addEventListener("click", function() {
+        console.log("Visitor is exploring my projects.");
+    });
+}
 
-contactForm.addEventListener("submit", function(event) {
-    event.preventDefault();
+// Contact form interaction
+const contactForm = document.querySelector("#contact-form");
 
-    alert("Thank you for contacting me! Your message has been received.");
+if (contactForm) {
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
 
-    contactForm.reset();
-});
+        alert("Thank you for your message! This form is currently a demo.");
+
+        contactForm.reset();
+    });
+}
